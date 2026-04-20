@@ -1,0 +1,42 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+      :root {
+        --background: #ffeeff;
+        --foreground: #113311;
+      }
+
+      .dark {
+        --background: #113311;
+        --foreground: #ffeeff;
+      }
+
+      @theme {
+        --color-background: var
+        (--background);
+        --color-foreground: var
+        (--foreground);
+      }
+    </style>
+  </head>
+  <body class="bg-background text-foreground dark:bg-neutral-900">
+    <header class="flex justify-between border-b-2 p-3">
+      <h1 class="text-3xl font-bold underline">Bienvenido!</h1>
+      <button
+        onclick="cambiarTema()"
+        class="border-2 border-solid px-3 bg-yellow-300 rounded-xl cursor-pointer hover:bg-yellow-400"
+      >
+        Dark
+      </button>
+    </header>
+    <script>
+      function cambiarTema(){
+        document.documentElement.classList.toggle("dark")
+      }
+    </script>
+  </body>
+</html>
